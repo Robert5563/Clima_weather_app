@@ -1,15 +1,30 @@
 Clima – Weather Forecast App
 
-A feature-rich weather forecasting application independently designed and developed using Flutter and Dart. Clima integrates WeatherAPI to provide real-time weather information and forecasts through a dynamic and interactive interface.
+A feature-rich weather forecasting application independently conceptualised, designed and developed using Flutter and Dart. Clima integrates WeatherAPI to deliver real-time weather information and forecasts through an interactive interface with dynamic, weather-responsive video backgrounds.
+
+Application Preview
+
+Home Screen
+
+City Search
+
+Weather Conditions
+
+Ohio	Glasgow	Edmonton
+		
+
+Demo Video
+
+Watch the Clima application demonstration
 
 Features
 
 * Real-Time Weather: Displays current weather conditions and temperature.
 * City Search: Search for weather information in different locations.
-* Hourly Forecast: View upcoming hourly weather conditions.
-* 7-Day Forecast: Access weather predictions for the next seven days.
-* Dynamic Backgrounds: Weather-responsive video backgrounds that adapt to current weather conditions.
-* Reusable Weather Models: Structured weather data handling for consistent presentation.
+* Hourly Forecast: Provides upcoming hourly weather information.
+* 7-Day Forecast: Displays weather predictions for the next seven days.
+* Dynamic Video Backgrounds: Background videos adapt to the current weather conditions.
+* Reusable Weather Models: Organises weather data and its visual representation.
 
 Technologies Used
 
@@ -19,21 +34,30 @@ Technologies Used
 * REST API
 * Visual Studio Code
 
-Screenshots and Demo
-
-Screenshots and a demonstration video of the application will be added to this repository.
-
 Getting Started
 
-To run the project locally:
+Prerequisites
 
-1. Clone the repository.
-2. Install Flutter and configure your development environment.
-3. Install project dependencies:
+* Flutter SDK
+* Dart SDK
+* Android Studio or a compatible development environment
+* A WeatherAPI API key
+
+Installation
+
+1. Clone this repository:
+
+git clone https://github.com/Robert5563/Clima_weather_app.git
+
+2. Navigate into the project directory:
+
+cd Clima_weather_app
+
+3. Install dependencies:
 
 flutter pub get
 
-4. Configure your WeatherAPI credentials in the application.
+4. Configure your WeatherAPI credentials.
 5. Run the application:
 
 flutter run
